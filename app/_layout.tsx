@@ -11,6 +11,7 @@ export const unstable_settings = {
 
 export default function RootLayout() {
   const colorScheme = useColorScheme();
+  console.log("Testing for dotenvx variable: ", process.env.EXPO_PUBLIC_TESTING_KEY);
 
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
