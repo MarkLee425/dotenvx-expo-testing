@@ -1,4 +1,5 @@
 # Welcome to your Expo app 👋
+# NOTE: The .env and .env.keys are intentionally shown in git repo for testing purposes
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
